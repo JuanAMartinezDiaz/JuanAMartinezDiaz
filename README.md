@@ -18,6 +18,7 @@ I built **Sentinel**, a public reference implementation for governing AI-agent a
 | **Accountability** | [Governance operating model](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio/blob/main/project-03-responsible-ai-policy/governance-operating-model.md) | Business ownership, validation, second-line challenge, escalation, and audit independence. |
 | **Control evidence** | [Synthetic finding-to-retest demonstration](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio/blob/main/evidence/control-lifecycle.md) | A documented weakness, bounded remediation, executable checks, and a restricted decision that changes when scope changes. |
 | **Agent authority** | [Sentinel code and tests](https://github.com/JuanAMartinezDiaz/sentinel-governed-workflow-twin) | A separate reference implementation examining action boundaries, approval conditions, execution permits, and evidence records. |
+| **AI evaluation and release judgment** | [Sentinel evaluation release](https://github.com/JuanAMartinezDiaz/sentinel-governed-workflow-twin/tree/main/evaluations/workflow-governance) | Reproducible synthetic scoring, approval-related misses, and the evidence behind a decision to withhold autonomous use. |
 
 **[Explore all five AI governance projects](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio)** · **[Read the portfolio's verification and limits](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio/blob/main/VERIFICATION.md)**
 
