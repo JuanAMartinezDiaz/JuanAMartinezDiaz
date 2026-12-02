@@ -10,7 +10,17 @@ I built **Sentinel**, a public reference implementation for governing AI-agent a
 
 [Contact Juan](mailto:juan@boundedagenticai.com) · [LinkedIn](https://www.linkedin.com/in/juan-martinez-diaz-50943411) · [Employer brief](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio/blob/main/EMPLOYER-BRIEF.md) · [Website](https://www.juanmartinez.ai)
 
-## Start with the evidence
+## Start here
+
+| Try or read | What to look for |
+| --- | --- |
+| [Try a Sentinel approval decision](https://huggingface.co/spaces/Juan-Martinez-Diaz/sentinel-governed-agent-demo) | Select the consequential payment scenario. Toggle the simulated approval and inspect the decision and evidence. |
+| [Read a second-line risk recommendation](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio/blob/main/project-02-risk-assessment/governance-review-memo.md) | See why an AI use case stays on hold and what evidence would justify reopening the decision. |
+| [Replay the Qwen and Nemotron evaluation](https://github.com/JuanAMartinezDiaz/sentinel-governed-workflow-twin/tree/main/evaluations/workflow-governance) | In 20 archived synthetic cases, Qwen had 9 exact matches and 0 misses under the historical safety rubric. Nemotron had 15 exact matches and 2 misses. The replay covers repeated templates. |
+
+[Browse the five interactive Hugging Face demos](https://huggingface.co/collections/Juan-Martinez-Diaz/ai-governance-portfolio-6b10a169b4bb7e2e83136b29) · [Read the employer brief](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio/blob/main/EMPLOYER-BRIEF.md)
+
+## More evidence
 
 | What to assess | Work sample | What it demonstrates |
 | --- | --- | --- |
@@ -20,11 +30,7 @@ I built **Sentinel**, a public reference implementation for governing AI-agent a
 | **Agent authority** | [Sentinel code and tests](https://github.com/JuanAMartinezDiaz/sentinel-governed-workflow-twin) | A separate reference implementation examining action boundaries, approval conditions, execution permits, and evidence records. |
 | **AI evaluation and release judgment** | [Sentinel evaluation release](https://github.com/JuanAMartinezDiaz/sentinel-governed-workflow-twin/tree/main/evaluations/workflow-governance) | Reproducible synthetic scoring, approval-related misses, and the evidence behind a decision to withhold autonomous use. |
 
-**[Explore all five AI governance projects](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio)** · **[Read the portfolio's verification and limits](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio/blob/main/VERIFICATION.md)**
-
-## Try the live demos
-
-The [interactive AI governance portfolio](https://huggingface.co/collections/Juan-Martinez-Diaz/ai-governance-portfolio-6b10a169b4bb7e2e83136b29) uses synthetic scenarios. Start with [Sentinel's approval and tool-permission demo](https://huggingface.co/spaces/Juan-Martinez-Diaz/sentinel-governed-agent-demo), then see [how Qwen and Nemotron performed on governance decisions](https://huggingface.co/spaces/Juan-Martinez-Diaz/qwen-nemotron-governance-evaluation).
+**[Explore the five GitHub governance projects](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio)** · **[Read the portfolio's verification and limits](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio/blob/main/VERIFICATION.md)**
 
 ## Experience behind the work
 
