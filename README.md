@@ -31,6 +31,9 @@ The [interactive AI governance portfolio](https://huggingface.co/collections/Jua
 - **Wells Fargo, former Vice President:** independent oversight of technology and information security risk; RCSA and control-review experience.
 - **U.S. Army technology leadership:** operational leadership, accountability, and large technology environments.
 - **MBA, Strategy & Leadership, Wake Forest University.**
+- **MIT Professional Education:** Applied Agentic AI for Organizational Transformation.
+- **MIT Sloan Executive Education:** Implementing Agentic AI.
+- **The Wharton School:** AI Strategy / AI for Business.
 - **Applied development:** Python, workflow analysis, agent permissions, reproducible checks, and local language-model experimentation.
 
 Public portfolio examples use synthetic data and were developed with AI assistance at my direction. Their [authorship and review record](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio/blob/main/AUTHORSHIP.md) distinguishes completed technical checks from my personal walkthrough. They contain no employer or customer records and establish no production certification or achieved customer savings.
