@@ -22,6 +22,10 @@ I built **Sentinel**, a public reference implementation for governing AI-agent a
 
 **[Explore all five AI governance projects](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio)** · **[Read the portfolio's verification and limits](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio/blob/main/VERIFICATION.md)**
 
+## Try the live demos
+
+The [interactive AI governance portfolio](https://huggingface.co/collections/Juan-Martinez-Diaz/ai-governance-portfolio-6b10a169b4bb7e2e83136b29) uses synthetic scenarios. Start with [Sentinel's approval and tool-permission demo](https://huggingface.co/spaces/Juan-Martinez-Diaz/sentinel-governed-agent-demo), then see [how Qwen and Nemotron performed on governance decisions](https://huggingface.co/spaces/Juan-Martinez-Diaz/qwen-nemotron-governance-evaluation).
+
 ## Experience behind the work
 
 - **Wells Fargo, former Vice President:** independent oversight of technology and information security risk; RCSA and control-review experience.
