@@ -1,8 +1,8 @@
 # Project portfolio
 
-Updated December 13, 2026.
+Updated December 20, 2026.
 
-My work connects AI use cases to accountable owners, independent challenge, control evidence, and defensible decisions. The strongest entry points for an employer are the applied governance portfolio and the separate Sentinel reference implementation.
+My work connects AI use cases to accountable owners, independent challenge, control evidence, and defensible decisions. The strongest entry points for an employer are the applied governance portfolio and the Sentinel product’s public reference implementation.
 
 ## Agent Authority Stress Test · December 13 release
 
@@ -28,13 +28,13 @@ The same lab explores risk scoring, a three-agent vote, control evidence and the
 
 The projects use a fictional financial institution, original analysis, and AI-assisted preparation. [Authorship and review status](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio/blob/main/AUTHORSHIP.md) distinguishes executed checks from proposed operational controls and Juan's personal walkthrough. The five-project learning structure credits Taimur Ijlal.
 
-## Sentinel Governed Workflow Twin
+## Sentinel | Governed Agentic AI Workflow Platform
 
-**Status: public synthetic reference implementation; production readiness is not established by this repository.**
+**Product by [Bounded Agentic Intelligence (BAI)](https://boundedagenticai.com).** This portfolio links to its public reference implementation and evidence.
 
 [Case study](https://www.juanmartinez.ai/sentinel-case-study/) · [Source](https://github.com/JuanAMartinezDiaz/sentinel-governed-workflow-twin) · [Interactive reference](https://juanamartinezdiaz.github.io/sentinel-governed-workflow-twin/) · [Run the demo](https://github.com/JuanAMartinezDiaz/sentinel-governed-workflow-twin/blob/main/RUN_DEMO.md)
 
-Sentinel examines how a workflow can constrain an agent's proposed action through identity and delegated authority, approval requirements, signed permits, protected execution, and correlated evidence. Its [framework mapping](https://github.com/JuanAMartinezDiaz/sentinel-governed-workflow-twin/blob/main/docs/framework-alignment.md) and [dated verification](https://github.com/JuanAMartinezDiaz/sentinel-governed-workflow-twin/blob/main/docs/verification-2026-11-09.md) identify what was actually checked.
+Sentinel uses a governed digital workflow twin to compare current and proposed AI-assisted workflows for business value, controls and execution authority. The public reference examines how a workflow can constrain an agent's proposed action through identity and delegated authority, approval requirements, signed permits, protected execution, and correlated evidence. Its [framework mapping](https://github.com/JuanAMartinezDiaz/sentinel-governed-workflow-twin/blob/main/docs/framework-alignment.md) and [dated verification](https://github.com/JuanAMartinezDiaz/sentinel-governed-workflow-twin/blob/main/docs/verification-2026-11-09.md) identify what was actually checked.
 
 ### Model evaluation
 
