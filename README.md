@@ -4,7 +4,7 @@
 
 I am a former Wells Fargo Vice President with experience in second-line technology and information security risk oversight. My work connects business objectives, risk assessments, accountable owners, and evidence that controls perform as intended.
 
-I built **Sentinel**, a public reference implementation for governing AI-agent actions, and founded **Bounded Agentic Intelligence**. My applied work explores how established risk disciplines can support AI adoption: classify the use, challenge the evidence, define authority, test the controls, and revisit the decision when conditions change.
+I founded **[Bounded Agentic Intelligence (BAI)](https://boundedagenticai.com)** and designed **Sentinel**, our governed agentic AI workflow platform. A governed digital workflow twin compares an existing process with its proposed AI-assisted design, including business value, security controls and execution authority before production changes. My applied work explores how established risk disciplines can support AI adoption: classify the use, challenge the evidence, define authority, test the controls, and revisit the decision when conditions change.
 
 **Based in North Carolina. Open to remote AI governance, technology risk, and control assurance opportunities.**
 
@@ -33,7 +33,7 @@ In 16 deliberately selected synthetic cases, a rule that checked only for a curr
 | **Risk judgment** | [AI risk assessment and executive decision](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio/blob/main/project-02-risk-assessment/governance-review-memo.md) | Independent challenge, residual-risk discipline, alternatives, and evidence required to reconsider a hold. |
 | **Accountability** | [Governance operating model](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio/blob/main/project-03-responsible-ai-policy/governance-operating-model.md) | Business ownership, validation, second-line challenge, escalation, and audit independence. |
 | **Control evidence** | [Synthetic finding-to-retest demonstration](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio/blob/main/evidence/control-lifecycle.md) | A documented weakness, bounded remediation, executable checks, and a restricted decision that changes when scope changes. |
-| **Agent authority** | [Sentinel code and tests](https://github.com/JuanAMartinezDiaz/sentinel-governed-workflow-twin) | A separate reference implementation examining action boundaries, approval conditions, execution permits, and evidence records. |
+| **Agent authority** | [Sentinel code and tests](https://github.com/JuanAMartinezDiaz/sentinel-governed-workflow-twin) | Sentinel’s public reference implementation examining action boundaries, approval conditions, execution permits, and evidence records. |
 | **AI evaluation and release judgment** | [Sentinel evaluation release](https://github.com/JuanAMartinezDiaz/sentinel-governed-workflow-twin/tree/main/evaluations/workflow-governance) | Reproducible synthetic scoring, approval-related misses, and the evidence behind a decision to withhold autonomous use. |
 
 **[Explore the governance case studies](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio)** · **[Read the portfolio's verification and limits](https://github.com/JuanAMartinezDiaz/ai-governance-portfolio/blob/main/VERIFICATION.md)**
